@@ -1,0 +1,97 @@
+
+* {
+    scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cormorant Garamond", serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color:aquamarine;
+    padding: 1rem;
+}
+
+.logo {
+    max-width: 5rem;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    margin-top: 30px;
+}
+
+.nav-a {
+    color: black;
+    padding: 10px;
+    text-decoration:none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.nav-a:hover {
+    text-decoration: underline;
+}
+
+#hero {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.hero-h2 {
+    padding: 15px;
+    height: 3rem;
+    font-size: 30px;
+}
+
+#galeria {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(350px, 2fr));
+    gap: 50px;
+}
+
+.cards {
+    padding: 20px;
+    margin: auto 10px auto 10px;
+    background-color: aquamarine;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 16px;
+    overflow: hidden;
+}
+
+
+.preco {
+    border-radius: 8px;
+    margin-top: 10px;
+    font-size: 20px;
+    font-style: oblique;
+    color: black;
+    background-color: green;
+    width: 20%;
+}
+
+.img-cancun{
+    max-width: 320px;
+    margin-left: 35px;
+}
+
+img {
+    max-width: 100%;
+}
+
+footer {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    background-color: aquamarine;
+    padding: 40px;
+}
+

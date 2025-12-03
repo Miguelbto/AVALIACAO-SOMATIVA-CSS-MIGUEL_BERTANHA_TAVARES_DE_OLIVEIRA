@@ -6,19 +6,24 @@
     <title>Document</title>
     <link rel="stylesheet" href="src/css/style.css">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
 </head>
 
 <body>
 
     <header>
-        <h1>logo do site</h1>
-        <img src="src/img/" alt="logo do site">
+        <img src="src/img/logo.png" alt="logo do site" class="logo">
+        
 
         <nav>
             <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#hero">hero</a></li>
-                <li><a href="#galeria">galeria</a></li>
+                <li><a class="nav-a" href="#">HOME</a></li>
+                <li><a class="nav-a" href="#hero">HERO</a></li>
+                <li><a class="nav-a" href="#galeria">GALERIA</a></li>
             </ul>
         </nav>
 
@@ -29,8 +34,8 @@
 
         <section id="hero">
 
-            <h2>Venha fazer uma viagem com nossa compania</h2>
-            <h3>Aqui você irá encontrar os melhores preços, viagens, e terá lembranças 
+            <h2 class="hero-h2">Venha fazer uma viagem com nossa compania</h2>
+            <h3 class="hero-h3">Aqui você irá encontrar os melhores preços, viagens, e terá lembranças 
                 dos lugares proporciados por nós que existiram para sempre na memoria,
                 quer ter uma experiência inesquecível? Entre em contato conosco!
             </h3>
@@ -39,8 +44,47 @@
 
         <section id="galeria">
 
+
             <article class="cards" >
-                <img src="" alt="">
+                <img src="src/img/roma.jpg" alt="imagem de Roma">
+                <p>Roma</p>
+                <p>Esse é um dos lugares mais bonitos do mundo, venha conhecer</p>
+                <p class="preco">1000,00R$</p>
+            </article>
+
+            <article class="cards" >
+                <img src="src/img/toquio.jpg" alt="imagem de Tóquio">
+                <p>Tóquio</p>
+                <p>Esse é um dos lugares mais bonitos do mundo, venha conhecer</p>
+                <p class="preco">1000,00R$</p>
+            </article>
+
+            <article class="cards" >
+                <img src="src/img/nova_york.jpg" alt="imagem de Nova york">
+                <p>Nova york</p>
+                <p>Esse é um dos lugares mais bonitos do mundo, venha conhecer</p>
+                <p class="preco">1000,00R$</p>
+            </article>
+
+            <article class="cards" >
+                <img src="src/img/paris.jpg" alt="imagem de Paris">
+                <p>Paris</p>
+                <p>Esse é um dos lugares mais bonitos do mundo, venha conhecer</p>
+                <p class="preco">1000,00R$</p>
+            </article>
+
+            <article class="cards" >
+                <img src="src/img/rio_de_janeiro.jpg" alt="imagem do Rio de Janeiro">
+                <p>Rio de Janeiro</p>
+                <p>Esse é um dos lugares mais bonitos do mundo, venha conhecer</p>
+                <p class="preco">1000,00R$</p>
+            </article>
+
+            <article class="cards" >
+                <img src="src/img/cancun.jpg" alt="imagem de Cancun" class="img-cancun" >
+                <p>Cancun</p>
+                <p>Esse é um dos lugares mais bonitos do mundo, venha conhecer</p>
+                <p class="preco">1000,00R$</p>
             </article>
 
         </section>
@@ -51,7 +95,7 @@
 
     <footer>
 
-
+            <p>Todos esses conteúdos são reservados e de propriedade do instagram: <a class="footer-a" href="#">@destino_certo</a></p>
 
     </footer>
 
